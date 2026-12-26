@@ -13296,31 +13296,34 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-router-dom@npm:^7.16.0":
-  version: 7.16.0
-  resolution: "react-router-dom@npm:7.16.0"
+"react-router-dom@npm:^7.18.8":
+  version: 7.18.8
+  resolution: "react-router-dom@npm:7.18.8"
   dependencies:
-    react-router: "npm:7.16.0"
+    react-router: "npm:7.18.8"
   peerDependencies:
     react: ">=18"
     react-dom: ">=18"
-  checksum: 10/f8d7da28bf1276c8a3bd2d85948b104810aa1b08e1ac761fbeccafbeb2f381aeb04c4ff3ec53c43e6a4e96564d1aa571d16b3a07e115f2b3782a16705bfde2c3
+  checksum: 10/ecc680dc6b4aeb5b08e9767ae1d5c135c8a28f1b9af87ba696177432782d16d3ad43e03364984fefbf45648156ebf2bb184ffb5d65a7259185137fa96c6f83d7
   languageName: node
   linkType: hard
 
-"react-router@npm:7.16.0":
-  version: 7.16.0
-  resolution: "react-router@npm:7.16.0"
+"react-router@npm:7.18.8":
+  version: 7.18.8
+  resolution: "react-router@npm:7.18.8"
   dependencies:
     cookie: "npm:^1.0.1"
     set-cookie-parser: "npm:^2.6.0"
   peerDependencies:
+    "@types/react": ">=18"
     react: ">=18"
     react-dom: ">=18"
   peerDependenciesMeta:
+    "@types/react":
+      optional: true
     react-dom:
       optional: true
-  checksum: 10/2c77d27170eab1dfa6f0593e846f9d352424cc789a505aaee9bee9c9da1ed9d6a044d0a476e3eaf240e73b09169b4ffb85b5910d026a34abd055aed5b2f5a5cb
+  checksum: 10/0a45f5f2692dbd22401cfd3bcecffdcfb0badbbe8202db3dfd915008a2733bb784f5302e627d969d92b45f2a23016745bd226c619d2e559306d212e42c4e9587
   languageName: node
   linkType: hard
 
@@ -14825,7 +14828,7 @@ __metadata:
     react-dropzone: "npm:^15.0.0"
     react-helmet: "npm:^6.1.0"
     react-hook-form: "npm:^7.85.0"
-    react-router-dom: "npm:^7.16.0"
+    react-router-dom: "npm:^7.18.8"
     rimraf: "npm:^6.1.4"
     rollup-plugin-visualizer: "npm:^7.1.1"
     sass: "npm:^1.107.1"
