@@ -84,7 +84,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.21",
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
     "@eslint/js": "^10.0.1",
     "@playwright/test": "^1.66.1",
